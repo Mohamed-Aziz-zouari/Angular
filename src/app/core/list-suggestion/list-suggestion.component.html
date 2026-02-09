@@ -35,16 +35,23 @@
       >
         {{ s.status }}
       </span>
+      <div class="mt-3 d-flex gap-2" >
+        
+        <button class="btn btn-outline-secondary btn-sm" [routerLink]="['/details/',s.id]">
+          Voir details
+        </button>
+      </div>
 
       <!-- Actions -->
       <div class="mt-3 d-flex gap-2" *ngIf="s.status !== 'refusee'">
         <button class="btn btn-primary btn-sm" (click)="like(s)">
-          👍 Like {{ s.nbLikes }}
+          Like {{ s.nbLikes }}
         </button>
 
         <button class="btn btn-outline-secondary btn-sm" (click)="addToFavorites(s)">
-          ☆ Ajouter aux favoris
+          Ajouter aux favoris
         </button>
+       
       </div>
     </div>
   </div>
