@@ -1,5 +1,6 @@
-import { SuggestionDetailsComponent } from './core/suggestion-details/suggestion-details.component';
-import { ListSuggestionComponent } from './core/list-suggestion/list-suggestion.component';
+import { Suggestion } from './models/suggestion';
+
+
 import {HomeComponent } from './core/home/home.component';
 import {NotFoundComponent } from './core/not-found/not-found.component';
 
@@ -14,9 +15,11 @@ const routes: Routes = [
 
  {path:'home', component:HomeComponent},
 
- {path:'listsugg',component:ListSuggestionComponent},
 
- {path:'details/:id',component:SuggestionDetailsComponent},
+
+ { path: 'suggestions', loadChildren: () => import('./features/suggestions/suggestions.module').then(m => m.SuggestionsModule) },
+
+ { path: 'users', loadChildren: () => import('./features/users/users.module').then(m => m.UsersModule) },
  {path:'**',component:NotFoundComponent},
 
 

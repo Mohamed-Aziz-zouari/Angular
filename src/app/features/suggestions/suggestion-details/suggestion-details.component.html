@@ -1,0 +1,19 @@
+<div class="container my-4">
+  <h3>{{ suggestion?.title }}</h3>
+  <p><strong>Catégorie:</strong> {{ suggestion?.category }}</p>
+  <p><strong>Date:</strong> {{ suggestion?.date | date:'dd/MM/yyyy' }}</p>
+  <p><strong>Status:</strong> {{ suggestion?.status }}</p>
+  <p><strong>Likes:</strong> {{ suggestion?.nbLikes }}</p>
+
+  <hr />
+  <p>{{ suggestion?.description }}</p>
+
+    <button class="btn btn-primary mt-3 me-2" (click)="next()">
+    Next
+    </button>
+
+  <button class="btn btn-secondary mt-3" (click)="backToList()">
+    Back to list
+  </button>
+
+</div>

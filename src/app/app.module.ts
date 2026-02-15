@@ -5,9 +5,9 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { HeaderComponent } from './core/header/header.component';
 import { FooterComponent } from './core/footer/footer.component';
-import { ListSuggestionComponent } from './core/list-suggestion/list-suggestion.component';
+
 import { FormsModule } from '@angular/forms';
-import { SuggestionDetailsComponent } from './core/suggestion-details/suggestion-details.component';
+
 import { HomeComponent } from './core/home/home.component';
 import { NotFoundComponent } from './core/not-found/not-found.component';
 
@@ -16,8 +16,6 @@ import { NotFoundComponent } from './core/not-found/not-found.component';
     AppComponent,
     HeaderComponent,
     FooterComponent,
-    ListSuggestionComponent,
-    SuggestionDetailsComponent,
     HomeComponent,
     NotFoundComponent
   ],
